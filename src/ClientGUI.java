@@ -1,5 +1,4 @@
 import gui.ClientWindow;
-
 import javax.swing.SwingUtilities;
 
 /**

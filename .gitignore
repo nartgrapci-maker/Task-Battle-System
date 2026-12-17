@@ -1,2 +1,2 @@
-bin/
-scoreboard.txt
+target/
+*.class
